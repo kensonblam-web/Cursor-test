@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <radialGradient id="bubble-red" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="25%" stop-color="#ff6b6b" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#c92a2a" stop-opacity="0.35"/>
+    </radialGradient>
+    <radialGradient id="bubble-blue" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="25%" stop-color="#4dabf7" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#1864ab" stop-opacity="0.35"/>
+    </radialGradient>
+    <radialGradient id="bubble-green" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="25%" stop-color="#69db7c" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#2b8a3e" stop-opacity="0.35"/>
+    </radialGradient>
+    <radialGradient id="bubble-purple" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="25%" stop-color="#b197fc" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#5f3dc4" stop-opacity="0.35"/>
+    </radialGradient>
+    <radialGradient id="bubble-orange" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="25%" stop-color="#ffa94d" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#d9480f" stop-opacity="0.35"/>
+    </radialGradient>
+    <radialGradient id="bubble-pink" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="25%" stop-color="#f783ac" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#c2255c" stop-opacity="0.35"/>
+    </radialGradient>
+    <radialGradient id="bubble-teal" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="25%" stop-color="#63e6be" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#087f5b" stop-opacity="0.35"/>
+    </radialGradient>
+    <radialGradient id="bubble-yellow" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="25%" stop-color="#ffe066" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#f59f00" stop-opacity="0.35"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="#0d1117"/>
+
+  <circle cx="180" cy="420" r="95" fill="url(#bubble-red)" stroke="#ff8787" stroke-width="1.5" stroke-opacity="0.5"/>
+  <ellipse cx="145" cy="385" rx="22" ry="14" fill="#ffffff" fill-opacity="0.55"/>
+
+  <circle cx="400" cy="300" r="130" fill="url(#bubble-blue)" stroke="#74c0fc" stroke-width="1.5" stroke-opacity="0.5"/>
+  <ellipse cx="350" cy="250" rx="30" ry="18" fill="#ffffff" fill-opacity="0.6"/>
+
+  <circle cx="620" cy="380" r="75" fill="url(#bubble-green)" stroke="#8ce99a" stroke-width="1.5" stroke-opacity="0.5"/>
+  <ellipse cx="595" cy="355" rx="16" ry="10" fill="#ffffff" fill-opacity="0.55"/>
+
+  <circle cx="280" cy="180" r="55" fill="url(#bubble-purple)" stroke="#d0bfff" stroke-width="1.5" stroke-opacity="0.5"/>
+  <ellipse cx="262" cy="165" rx="12" ry="8" fill="#ffffff" fill-opacity="0.55"/>
+
+  <circle cx="550" cy="150" r="45" fill="url(#bubble-orange)" stroke="#ffc078" stroke-width="1.5" stroke-opacity="0.5"/>
+  <ellipse cx="536" cy="138" rx="10" ry="6" fill="#ffffff" fill-opacity="0.55"/>
+
+  <circle cx="100" cy="200" r="35" fill="url(#bubble-pink)" stroke="#faa2c1" stroke-width="1.5" stroke-opacity="0.5"/>
+  <ellipse cx="88" cy="190" rx="8" ry="5" fill="#ffffff" fill-opacity="0.55"/>
+
+  <circle cx="700" cy="220" r="28" fill="url(#bubble-teal)" stroke="#96f2d7" stroke-width="1.5" stroke-opacity="0.5"/>
+  <ellipse cx="690" cy="212" rx="7" ry="4" fill="#ffffff" fill-opacity="0.55"/>
+
+  <circle cx="480" cy="480" r="40" fill="url(#bubble-yellow)" stroke="#ffd43b" stroke-width="1.5" stroke-opacity="0.5"/>
+  <ellipse cx="465" cy="468" rx="9" ry="6" fill="#ffffff" fill-opacity="0.55"/>
+
+  <circle cx="320" cy="500" r="22" fill="url(#bubble-blue)" stroke="#74c0fc" stroke-width="1" stroke-opacity="0.4"/>
+  <ellipse cx="312" cy="494" rx="5" ry="3" fill="#ffffff" fill-opacity="0.5"/>
+
+  <circle cx="680" cy="500" r="18" fill="url(#bubble-pink)" stroke="#faa2c1" stroke-width="1" stroke-opacity="0.4"/>
+  <ellipse cx="674" cy="495" rx="4" ry="3" fill="#ffffff" fill-opacity="0.5"/>
+</svg>
